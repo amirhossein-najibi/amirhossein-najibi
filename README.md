@@ -1,9 +1,5 @@
 <!-- PROFILE HEADER -->
-<div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:080F25,50:123B70,100:7138B8&height=220&section=header&text=Amirhossein%20Najibi&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20AI%20%26%20Computer%20Vision%20Engineer&descAlignY=58&descSize=17)
-
-</div>
 
 ---
 
