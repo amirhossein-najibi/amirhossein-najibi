@@ -211,13 +211,7 @@ Some of the areas I enjoy exploring and developing projects in:
 
 ---
 
-## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amirhossein-najibi&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
 
 ---
 
