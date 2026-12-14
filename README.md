@@ -222,13 +222,7 @@ I enjoy transforming ideas into practical projects through programming, experime
 
 ---
 
-# 📈 CONTRIBUTION GRAPH
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirhossein-najibi&bg_color=0d1117&color=00d9ff&line=8a2be2&point=ffffff&area=true&hide_border=true"/>
-
-</div>
 
 ---
 
