@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:123B70,70:5425A8,100:00C9FF&height=220&section=header&text=AMIRHOSSEIN%20NAJIBI&fontSize=43&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%26%20COMPUTER%20VISION&descAlignY=60&descSize=16"/>
+
 
 <a href="https://github.com/amirhossein-najibi">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Computer+Vision+%26+Deep+Learning;YOLO+%7C+OpenCV+%7C+PyTorch;Desktop+%26+Android+Development;Embedded+Systems+%26+Raspberry+Pi" />
